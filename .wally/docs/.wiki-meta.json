@@ -1,0 +1,458 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "commitHash": "7e93e6c1a1a56cc9d4236ee68b0b1402574e9e66",
+  "branch": "chore/wally-init-20261129-c21344",
+  "mode": "full",
+  "pageCount": 34,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/sop-context-routing.md",
+    "architecture/task-factory.md",
+    "architecture/token-collection-pipeline.md",
+    "architecture/multi-client-distribution.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/git-cli.md",
+    "integrations/downstream/ide-session-stores.md",
+    "integrations/downstream/remote-git-hosting.md",
+    "business/index.md",
+    "business/wf-sop-task-lifecycle.md",
+    "business/wf-local-repo-basics.md",
+    "business/wf-branch-collaboration.md",
+    "business/wf-lfs-large-files.md",
+    "business/wf-submodule-management.md",
+    "business/wf-remote-migration.md",
+    "business/domain-models/index.md",
+    "business/domain-models/sop-task-artifacts.md",
+    "business/domain-models/token-store-and-ledgers.md",
+    "contracts/api-reference.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    "AGENTS.md": [
+      "overview/system-architecture.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/sop-context-routing.md",
+      "architecture/multi-client-distribution.md",
+      "operations/boundary.md"
+    ],
+    ".wally/scripts/sop_context.py": [
+      "overview/system-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/sop-context-routing.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/git-cli.md",
+      "business/wf-sop-task-lifecycle.md",
+      "business/domain-models/index.md",
+      "business/domain-models/token-store-and-ledgers.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "operations/dev-and-test.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    ".wally/scripts/create_task.py": [
+      "overview/system-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/task-factory.md",
+      "business/wf-sop-task-lifecycle.md",
+      "business/domain-models/sop-task-artifacts.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "operations/dev-and-test.md"
+    ],
+    ".claude/hooks/_token_common.py": [
+      "overview/system-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/token-collection-pipeline.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/git-cli.md",
+      "integrations/downstream/ide-session-stores.md",
+      "business/domain-models/index.md",
+      "business/domain-models/token-store-and-ledgers.md",
+      "contracts/error-codes.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    ".codebuddy/hooks/stop_token_collect.py": [
+      "overview/system-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/token-collection-pipeline.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/ide-session-stores.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "contracts/configuration.md",
+      "operations/runbook-and-observability.md"
+    ],
+    ".codebuddy/scripts/token_report.py": [
+      "overview/system-architecture.md",
+      "overview/callchain-panorama.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/token-collection-pipeline.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/git-cli.md",
+      "integrations/downstream/ide-session-stores.md",
+      "business/domain-models/token-store-and-ledgers.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "contracts/configuration.md",
+      "operations/dev-and-test.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    ".wally/install-state.json": [
+      "overview/system-architecture.md",
+      "overview/glossary.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/task-factory.md",
+      "architecture/multi-client-distribution.md",
+      "business/domain-models/index.md",
+      "business/domain-models/token-store-and-ledgers.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/boundary.md"
+    ],
+    ".wally/profiles/project.md": [
+      "overview/system-architecture.md",
+      "architecture/task-factory.md",
+      "architecture/multi-client-distribution.md",
+      "business/domain-models/sop-task-artifacts.md",
+      "operations/dev-and-test.md",
+      "operations/boundary.md"
+    ],
+    ".claude/settings.json": [
+      "overview/system-architecture.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/multi-client-distribution.md",
+      "integrations/index.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md"
+    ],
+    "readme.md": [
+      "overview/system-architecture.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "business/index.md",
+      "business/wf-local-repo-basics.md",
+      "operations/dev-and-test.md",
+      "operations/boundary.md"
+    ],
+    ".wally/core/scope.md": [
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "architecture/sop-context-routing.md",
+      "business/wf-sop-task-lifecycle.md"
+    ],
+    "git-basic.md": [
+      "overview/business-architecture.md",
+      "integrations/index.md",
+      "integrations/downstream/git-cli.md",
+      "integrations/downstream/remote-git-hosting.md",
+      "business/index.md",
+      "business/wf-local-repo-basics.md",
+      "business/wf-branch-collaboration.md",
+      "business/wf-remote-migration.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "git-branch.md": [
+      "overview/business-architecture.md",
+      "integrations/downstream/remote-git-hosting.md",
+      "business/index.md",
+      "business/wf-branch-collaboration.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "git-lfs.md": [
+      "overview/business-architecture.md",
+      "integrations/downstream/remote-git-hosting.md",
+      "business/index.md",
+      "business/wf-lfs-large-files.md"
+    ],
+    "git-remote.md": [
+      "overview/business-architecture.md",
+      "integrations/downstream/remote-git-hosting.md",
+      "business/index.md",
+      "business/wf-remote-migration.md"
+    ],
+    "git-submodule.md": [
+      "overview/business-architecture.md",
+      "integrations/downstream/remote-git-hosting.md",
+      "business/index.md",
+      "business/wf-submodule-management.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/core/workflow.md": [
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "architecture/sop-context-routing.md",
+      "business/index.md",
+      "business/wf-sop-task-lifecycle.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/core/gates.md": [
+      "overview/business-architecture.md",
+      "architecture/token-collection-pipeline.md",
+      "business/index.md",
+      "business/wf-sop-task-lifecycle.md",
+      "operations/runbook-and-observability.md"
+    ],
+    ".codebuddy/settings.json": [
+      "overview/callchain-panorama.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/multi-client-distribution.md",
+      "integrations/index.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md"
+    ],
+    ".codex/hooks.json": [
+      "overview/callchain-panorama.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/multi-client-distribution.md",
+      "integrations/index.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md"
+    ],
+    ".wally/core/entry.md": [
+      "overview/glossary.md",
+      "architecture/sop-context-routing.md",
+      "business/wf-sop-task-lifecycle.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/plans-template/00-overview.md": [
+      "overview/glossary.md",
+      "architecture/task-factory.md",
+      "business/wf-sop-task-lifecycle.md",
+      "business/domain-models/index.md",
+      "business/domain-models/sop-task-artifacts.md"
+    ],
+    ".cursor/hooks.json": [
+      "architecture/module-dep-matrix.md",
+      "architecture/multi-client-distribution.md",
+      "integrations/index.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md"
+    ],
+    ".wally/config.json": [
+      "architecture/task-factory.md",
+      "business/wf-sop-task-lifecycle.md",
+      "business/domain-models/index.md",
+      "business/domain-models/sop-task-artifacts.md",
+      "business/domain-models/token-store-and-ledgers.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/commit.md": [
+      "architecture/task-factory.md",
+      "business/wf-sop-task-lifecycle.md"
+    ],
+    ".claude/hooks/claude_token_collect.py": [
+      "architecture/token-collection-pipeline.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/ide-session-stores.md",
+      "contracts/configuration.md"
+    ],
+    ".cursor/hooks/cursor_token_collect.py": [
+      "architecture/token-collection-pipeline.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/ide-session-stores.md",
+      "contracts/configuration.md"
+    ],
+    ".codex/hooks/codex_token_collect.py": [
+      "architecture/token-collection-pipeline.md",
+      "integrations/topology-and-mapping.md",
+      "integrations/downstream/ide-session-stores.md",
+      "contracts/configuration.md"
+    ],
+    ".cursor/rules/wally-sop.mdc": [
+      "architecture/multi-client-distribution.md"
+    ],
+    ".github/copilot-instructions.md": [
+      "architecture/multi-client-distribution.md"
+    ],
+    ".gitignore": [
+      "integrations/downstream/ide-session-stores.md",
+      "integrations/downstream/remote-git-hosting.md",
+      "business/domain-models/token-store-and-ledgers.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/boundary.md"
+    ],
+    ".wally/review.md": [
+      "business/wf-sop-task-lifecycle.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "img/lfs.png": [
+      "business/wf-lfs-large-files.md",
+      "operations/boundary.md"
+    ],
+    ".wally/rules/README.md": [
+      "operations/dev-and-test.md"
+    ],
+    ".wally/docs/unittest/unittest.md": [
+      "operations/dev-and-test.md"
+    ],
+    ".wally/docs/integration_test/integration_test.md": [
+      "operations/dev-and-test.md"
+    ],
+    ".wally/docs/devops/env.md": [
+      "operations/deployment-and-runtime.md"
+    ],
+    ".wally/docs/devops/test-env-deploy.md": [
+      "operations/deployment-and-runtime.md"
+    ],
+    "LICENSE": [
+      "operations/boundary.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/core/knowledge.md": [
+      "operations/boundary.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "architecture/sop-context-routing.md",
+      "sourcePaths": [
+        ".wally/scripts/sop_context.py",
+        ".wally/core/entry.md",
+        ".wally/core/scope.md",
+        "AGENTS.md",
+        ".wally/versions/3f84e7245abcc75d/core/workflow.md"
+      ],
+      "dependsOn": [
+        "architecture/task-factory.md"
+      ],
+      "usedBy": [
+        "business/wf-sop-task-lifecycle.md",
+        "contracts/api-reference.md",
+        "contracts/error-codes.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "architecture/task-factory.md",
+      "sourcePaths": [
+        ".wally/scripts/create_task.py",
+        ".wally/install-state.json",
+        ".wally/config.json",
+        ".wally/profiles/project.md",
+        ".wally/versions/3f84e7245abcc75d/plans-template/00-overview.md",
+        ".wally/versions/3f84e7245abcc75d/commit.md"
+      ],
+      "dependsOn": [
+        "business/domain-models/sop-task-artifacts.md"
+      ],
+      "usedBy": [
+        "business/wf-sop-task-lifecycle.md",
+        "architecture/sop-context-routing.md"
+      ]
+    },
+    {
+      "page": "architecture/token-collection-pipeline.md",
+      "sourcePaths": [
+        ".claude/hooks/_token_common.py",
+        ".codebuddy/hooks/stop_token_collect.py",
+        ".claude/hooks/claude_token_collect.py",
+        ".cursor/hooks/cursor_token_collect.py",
+        ".codex/hooks/codex_token_collect.py",
+        ".codebuddy/scripts/token_report.py",
+        ".wally/versions/3f84e7245abcc75d/core/gates.md"
+      ],
+      "dependsOn": [
+        "integrations/downstream/ide-session-stores.md",
+        "integrations/downstream/git-cli.md"
+      ],
+      "usedBy": [
+        "operations/runbook-and-observability.md",
+        "business/domain-models/token-store-and-ledgers.md",
+        "integrations/topology-and-mapping.md"
+      ]
+    },
+    {
+      "page": "architecture/multi-client-distribution.md",
+      "sourcePaths": [
+        "AGENTS.md",
+        ".claude/settings.json",
+        ".codebuddy/settings.json",
+        ".codex/hooks.json",
+        ".cursor/hooks.json",
+        ".cursor/rules/wally-sop.mdc",
+        ".github/copilot-instructions.md",
+        ".wally/install-state.json",
+        ".wally/profiles/project.md"
+      ],
+      "dependsOn": [
+        "architecture/sop-context-routing.md",
+        "architecture/token-collection-pipeline.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md",
+        "operations/dev-and-test.md"
+      ]
+    }
+  ],
+  "externalPages": {
+    "note": "wally-init SOP 执行规范页，仅链接不纳入 pageOrder/G1 双射（依据 .wally/versions/3f84e7245abcc75d/core/knowledge.md 的权威源约定）",
+    "pages": [
+      "apis/index.md",
+      "apis/_template.md",
+      "sqls/README.md",
+      "unittest/unittest.md",
+      "integration_test/integration_test.md",
+      "devops/env.md",
+      "devops/test-env-deploy.md"
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
