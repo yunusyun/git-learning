@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "No real deployment command found in candidate files (README.md only describes the repository as a git tips/practice repo)",
+    "No target environment or deployment entrypoint documented",
+    "No verification or rollback procedure documented",
+    "No integration test command or success criteria documented"
+  ]
+}
